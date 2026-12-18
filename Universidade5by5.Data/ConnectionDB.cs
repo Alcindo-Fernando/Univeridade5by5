@@ -6,7 +6,7 @@ namespace Universidade5by5.Data
     {
         private static string connectionString = "Data Source=179.108.107.183;" +
             "User ID=interacao;" +
-            "Password=SqlServer@2026;" +
+            "Password=.......;" +
             "TrustServerCertificate=True;" +
             "Database = Matricula_Alcindo;"; 
 

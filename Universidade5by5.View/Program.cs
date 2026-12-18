@@ -11,7 +11,7 @@ var m = new Matricula(2026, 2, 124567);
 //DisciplinaRepository disciplinaRepository = new DisciplinaRepository();
 
 
-//MatriculaRepository matriculaRepository = new MatriculaRepository();
+MatriculaRepository matriculaRepository = new MatriculaRepository();
 
 
 //disciplinaRepository.InsertDisciplina(d);
@@ -62,6 +62,29 @@ DisciplinaRepository disciplinaRepository = new();
 
 //disciplinaRepository.UpdateCargaHorariaDisciplinas("DW", 120);
 
-disciplinaRepository.DeletarDisciplina("DW");
+//disciplinaRepository.DeletarDisciplina("DW");
 
-DisciplinaRepository.MostrarDisciplinas();
+//DisciplinaRepository.MostrarDisciplinas();
+
+//matriculaRepository.updateAllMatricula(5, 2025, 1, "I", 3084754);
+
+//MatriculaRepository.MostrarMatriculas();
+
+//MatriculaRepository.MostarMatriculasPorRa(3084754);
+
+DisciplinaMatriculaRepository disciplinaMatriculaRepository = new();
+
+//DisciplinaMatricula disciplinaMatricula = new(3, "BD");
+
+//disciplinaMatriculaRepository.InsertDisciplinaMatricula(disciplinaMatricula);
+
+//disciplinaMatriculaRepository.updateNota1(2, 5.7m);
+//disciplinaMatriculaRepository.updateNota2(2, 8.3m);
+//disciplinaMatriculaRepository.updateSub(1, 6.0m);
+
+disciplinaMatriculaRepository.updateFaltas(2, 5);
+
+DisciplinaMatriculaRepository.mostrarDisciplinaMatricula();
+
+
+
